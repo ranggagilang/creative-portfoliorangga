@@ -27,7 +27,7 @@ const CERTIFICATE_FILES = [
   { file: "uix1.png", title: "Sertifikat 01", issuer: "", year: "", width: 1200, height: 1700 },
   { file: "bbpvp1.png", title: "Sertifikat 02", issuer: "", year: "", width: 1600, height: 1100 },
   { file: "bnsp1.png", title: "Sertifikat BNSP 1", issuer: "BNSP", year: "", width: 900, height: 2000 },
-  { file: "poster1.png", title: "Sertifikat BNSP 2", issuer: "BNSP", year: "", width: 1600, height: 1100 }, // isi file: "bnsp2.png" setelah fotonya ada
+  { file: "poster1.png", title: "Sertifikat Poster", issuer: "Poster", year: "", width: 1200, height: 1100 },
   { file: "rbw1.png", title: "Sertifikat 05", issuer: "", year: "", width: 1200, height: 1700 },
   { file: "film1.png", title: "Sertifikat 06", issuer: "", year: "", width: 1600, height: 1100 },
   { file: "plth1.png", title: "Sertifikat 07", issuer: "", year: "", width: 900, height: 2000 },
