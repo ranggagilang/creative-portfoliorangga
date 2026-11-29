@@ -24,7 +24,7 @@ type Certificate = {
 // 7. Tambah sertifikat baru dengan menyalin satu baris data di bawah.
 // =====================================================================
 const CERTIFICATE_FILES = [
-  { file: "uix1.png", title: "Sertifikat 01", issuer: "", year: "", width: 1200, height: 1700 },
+  { file: "pj2.png", title: "Sertifikat 01", issuer: "", year: "", width: 1200, height: 1700 },
   { file: "bbpvp1.png", title: "Sertifikat 02", issuer: "", year: "", width: 1600, height: 1100 },
   { file: "bnsp1.png", title: "Sertifikat BNSP 1", issuer: "BNSP", year: "", width: 900, height: 2000 },
   { file: "uix1.png", title: "Sertifikat Poster", issuer: "Poster", year: "", width: 1200, height: 1100 },
