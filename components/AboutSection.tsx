@@ -86,39 +86,6 @@ const DOCUMENTATION_ITEMS = [
     gradient: "from-blue-600 to-indigo-700",
     image: "/doc-yudisium.jpg",
   },
-  {
-    id: "doc-2",
-    short: "Praktikum Coding Lab",
-    title: "Praktikum Laboratorium IT & Coding Lab",
-    category: "Riset & Pengembangan",
-    badge: "💻 Software Lab",
-    date: "2023 - 2024",
-    desc: "Sesi intensif pengembangan perangkat lunak, perancangan antarmuka pengguna, eksplorasi framework modern, dan deployment aplikasi web/mobile.",
-    gradient: "from-blue-500 to-cyan-600",
-    image: "/doc-lab.jpg",
-  },
-  {
-    id: "doc-3",
-    short: "Seminar & Kepanitiaan",
-    title: "Dokumentasi Seminar & Kepanitiaan Kampus",
-    category: "Organisasi & Event",
-    badge: "🤝 Event & Media",
-    date: "2023 - 2025",
-    desc: "Terlibat aktif sebagai tim media publikasi dan dokumentasi visual untuk seminar teknologi berskala nasional serta workshop kreatif kampus.",
-    gradient: "from-indigo-600 to-purple-600",
-    image: "/doc-seminar.jpg",
-  },
-  {
-    id: "doc-4",
-    short: "Pameran Desain",
-    title: "Pameran Desain & Karya Multimedia Digital",
-    category: "Karya Kreatif",
-    badge: "🎨 Showcase Desain",
-    date: "2024",
-    desc: "Eksplorasi pembuatan branding kit komprehensif, aset UI interaktif, color grading sinematik, serta presentasi portofolio di hadapan penguji dan audiens.",
-    gradient: "from-sky-600 to-blue-700",
-    image: "/doc-karya.jpg",
-  },
 ];
 
 // Pengalaman kerja (2 pengalaman). Foto: taruh file di public/ sesuai path "image"; kalau belum ada, tampil placeholder gradasi.
@@ -146,7 +113,7 @@ const EXPERIENCES = [
     photos: [],
   },
   {
-    period: "Agustus 2025 – Januari 2026",
+    period: "Januari 2026 – Juni 2026",
     role: "IT Developer",
     company: "Program Studi Teknik Elektro, UNTIRTA",
     place: "Cilegon, Indonesia",
@@ -168,7 +135,7 @@ const EXPERIENCES = [
 
 const EDUCATIONS = [
   {
-    period: "2021 - 2024",
+    period: "2023 - 2026",
     degree: "Diploma III (D3)",
     school: "Universitas Brawijaya · Vokasi",
     highlight: "Menjadi Top 3 Yudisium Periode 55",
